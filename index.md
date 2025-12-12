@@ -27,5 +27,6 @@ This policy may be updated in the future. Any changes will be reflected on this 
 
 ## Contact
 If you have questions about this Privacy Policy, contact:  
-📧 **support@opsoh.com**
+📧 support@opsoh.com
+
 
