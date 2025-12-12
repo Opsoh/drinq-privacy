@@ -12,7 +12,7 @@ No accounts are required to use the app.
 DRINQ does not use analytics, tracking, advertising SDKs, or third-party services.
 
 ## Apple Watch
-Hydration data is synced locally between iPhone and Apple Watch using Apple’s WatchConnectivity framework.  
+Hydration data is synced locally between the iPhone and Apple Watch using Apple’s WatchConnectivity framework.  
 This data remains on your devices and is not transmitted externally.
 
 ## Data Storage
@@ -27,4 +27,5 @@ This policy may be updated in the future. Any changes will be reflected on this 
 
 ## Contact
 If you have questions about this Privacy Policy, contact:  
-📧 **support@getdrinq.com**
+📧 **support@opsoh.com**
+
